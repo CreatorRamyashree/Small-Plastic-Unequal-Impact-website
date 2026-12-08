@@ -1,0 +1,75 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Quiz</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="quiz.css">
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+
+
+</head>
+
+<body>
+
+    <nav class="topnav">
+        <a class="brand" href="Homepage.html">
+            <img class="brand-logo" src="logo.png" alt="Small Plastics, Unequal Impacts logo">
+            <span class="brand-text">
+                <strong>Small Plastics, Unequal Impacts</strong>
+            </span>
+        </a>
+        <div class="nav-links">
+            <a href="Homepage.html">Home</a>
+            <a href="Facts.html">Facts and Info</a>
+            <a class="active" href="Quiz.html">Quiz</a>
+            <a href="contact.html">Contact</a>
+        </div>
+    </nav>
+
+    <div class="quiz-container">
+
+        <h1>Test Your Knowledge!</h1>
+        <p>How much do you know about plastic pollution?</p>
+
+        <div class="progress-info">
+            <span id="questionNumber">Question 1 of 10</span>
+            <span id="progressPercent">0%</span>
+        </div>
+
+        <div class="progress-bar-container">
+            <div id="progressBar"></div>
+        </div>
+
+        <h2 id="questionText" tabindex="-1">Question goes here</h2>
+
+        <div id="answerButtons" class="answer-buttons"></div>
+
+        <p id="feedback"></p>
+
+        <button id="nextButton" disabled>Next Question</button>
+
+        <div id="resultArea" hidden>
+            <h2>Your Results!</h2>
+            <p id="finalScore"></p>
+            <p id="finalMessage"></p>
+        </div>
+
+        <button id="restartButton" hidden>Try Again</button>
+
+    </div>
+
+   
+    <div style="text-align: center">
+    <footer>
+        <p>Copyright reserved - Small Plastics, Unequal Impacts</p>
+        <p>Developed with love Ramyashree!!</p>
+        <p>Issue? Call: +91784356102</p>
+    </footer>
+</div>
+
+    <script src="quiz.js"></script>
+</body>
+</html>
